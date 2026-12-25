@@ -1,0 +1,46 @@
+{
+  "shuffle": {
+    "author": "Kenney",
+    "license": "CC0 1.0",
+    "source": "https://kenney.nl/assets/casino-audio",
+    "mirror": "https://cc0-sounds.exi.software/download/kenney_casinoaudio/",
+    "file_url": "https://raw.githubusercontent.com/rowink/CC0-Sounds-Web/main/public/sounds/kenney_casinoaudio/Audio/cardShuffle.ogg",
+    "sha256": "96c84883a30845ede723a4cf2e8369e9837e7dd4e0d4eb0212b0a7ed21b0f544",
+    "bytes": 30002
+  },
+  "select": {
+    "author": "Kenney",
+    "license": "CC0 1.0",
+    "source": "https://kenney.nl/assets/casino-audio",
+    "mirror": "https://cc0-sounds.exi.software/download/kenney_casinoaudio/",
+    "file_url": "https://raw.githubusercontent.com/rowink/CC0-Sounds-Web/main/public/sounds/kenney_casinoaudio/Audio/cardSlide1.ogg",
+    "sha256": "006cf9822d15d7063f8899e56041f41646df30adb6fbd8b974ee5d5420012690",
+    "bytes": 8833
+  },
+  "place": {
+    "author": "Kenney",
+    "license": "CC0 1.0",
+    "source": "https://kenney.nl/assets/casino-audio",
+    "mirror": "https://cc0-sounds.exi.software/download/kenney_casinoaudio/",
+    "file_url": "https://raw.githubusercontent.com/rowink/CC0-Sounds-Web/main/public/sounds/kenney_casinoaudio/Audio/cardPlace1.ogg",
+    "sha256": "d8f26c33a665dcbdcc6f632f6050bc9dd548feb0d4942d4547615926d3926810",
+    "bytes": 9624
+  },
+  "glimmer": {
+    "author": "opticaillusions",
+    "name": "Glimmer.wav",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/opticaillusions/sounds/521873/",
+    "file_url": "https://cdn.freesound.org/previews/521/521873_7363906-hq.mp3",
+    "sha256": "3f4109222c68ce1b4e961cb6ad5f1f4441ff23cd8177af2cfd58439e2992e7a2",
+    "bytes": 111657,
+    "notes": "Publicly available HQ sound-effect preview; no musical score."
+  },
+  "reveal.wav": {
+    "derived_from": [
+      "place",
+      "glimmer"
+    ],
+    "edit": "short trim, gain, overlay of existing material, subtle delayed copies and fade-out"
+  }
+}
